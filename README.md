@@ -12,9 +12,13 @@ The application is built with Python, Tkinter, SQLite, and Paramiko.
 - Edit and delete saved profiles
 - Store application data outside the source directory
 
-## Security note
+## Security warning
 
-The current version stores server passwords in the local SQLite database. This keeps the workflow simple for the first release, but it is intended for trusted local machines only.
+The current version stores server passwords in the local SQLite database in plain text.
+
+This keeps the workflow simple for the first release, but it also means the app should only be used on trusted local machines. Do not use this version on shared, public, or untrusted computers.
+
+The local database is ignored by Git and must not be committed or shared.
 
 Future versions may add SSH key authentication or system keyring support.
 
